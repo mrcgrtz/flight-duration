@@ -27,7 +27,7 @@
     "php": ">=8.5",
     "slim/slim": "^4.14",
     "slim/psr7": "^1.7",
-    "zircote/swagger-php": "^5.1"
+    "zircote/swagger-php": "^7.11"
   },
   "require-dev": {
     "friendsofphp/php-cs-fixer": "^3.75",
